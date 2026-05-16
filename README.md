@@ -86,5 +86,5 @@ Example results:
 Coral reefs are the "rainforests of the sea." By automating the identification process, this tool reduces the manual labor required for reef surveys, enabling faster response times to bleaching events and biodiversity shifts.
 
 ---
-*Made with ❤️ for Marine Conservation*
+*Made with ❤️*
 "# Coral-Reef-Image-Classifier" 
